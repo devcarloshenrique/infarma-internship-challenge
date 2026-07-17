@@ -1,10 +1,10 @@
 {
   "name": "infarma-internship-challenge",
   "version": "1.0.0",
-  "description": "Bem-vindo(a)! Ficamos muito felizes com o seu interesse em fazer parte do nosso time na Infarma Sistemas.",
-  "type": "commonjs",
+  "description": "Desafio Técnico - Infarma Sistemas",
+  "type": "module",
   "scripts": {
-    "dev": "tsx index.ts",
+    "dev": "tsx src/index.ts",
     "test": "vitest run"
   },
   "repository": {
@@ -14,10 +14,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/devcarloshenrique/infarma-internship-challenge/issues"
-  },
-  "homepage": "https://github.com/devcarloshenrique/infarma-internship-challenge#readme",
   "devDependencies": {
     "@types/node": "^26.1.1",
     "tsx": "^4.23.1",
